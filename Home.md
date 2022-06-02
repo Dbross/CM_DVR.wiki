@@ -3,18 +3,8 @@ Welcome to Multidimensional DVR's documentation!
 
 Contents:
 
-* Introduction
+* [[Introduction]]
 
-* DVR Interface
+* [[DVR Interface]]
 
-* Potgen Interface
-
-
-Indices and tables
-******************
-
-* Index
-
-* Module Index
-
-* Search Page
+* [[Potgen Interface]]
