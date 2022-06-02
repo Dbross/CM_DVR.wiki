@@ -1,6 +1,3 @@
-Introduction
-************
-
 This program was developed to calculate rovibrational levels by
 solving n-dimensional potentials. The program is capable of generating
 the necessary grid and, once the potential energy for those
